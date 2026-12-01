@@ -1,5 +1,13 @@
 # @agentdata/plugin-elizaos
 
+> **Deprecated (29 November 2026).** Most endpoints this plugin calls were withdrawn because their data
+> sources do not allow resale; they now answer `410 Gone`. The npm package `@agentdata/plugin-elizaos` is
+> deprecated for the same reason. Use [agentdata-mcp](https://github.com/speteai/agentdata-mcp)
+> (`npx agentdata-mcp`) or the remote MCP endpoint `https://agentdata-api.com/mcp` instead; the live
+> catalogue is always at [agentdata-api.com/.well-known/x402](https://agentdata-api.com/.well-known/x402).
+> This repository is archived.
+
+
 **ElizaOS plugin** exposing the [AgentData API](https://agentdata-api.com) as agent actions. Real-time crypto market data for your ElizaOS agent via [x402](https://www.x402.org) micropayments on Base Mainnet.
 
 [![ElizaOS](https://img.shields.io/badge/elizaOS-compatible-orange)](https://elizaos.github.io)
